@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Olivia Rodrigo | you seem pretty sad for a girl so in love — Fase 3</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="imagenes/logo_olivia.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,600;0,800;1,400&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body data-page="home">
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <header class="main-header">
+        <div class="header-container">
+            <a href="index.html" class="logo-container">
+                <img src="imagenes/logo_olivia.png" alt="Logo de Olivia Rodrigo">
+                <span class="site-title">OLIVIA RODRIGO</span>
+            </a>
+
+            <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+                <ul>
+                    <li><a href="index.html" class="nav-link active">Inicio</a></li>
+                    <li><a href="#concepto" class="nav-link">El Álbum</a></li>
+                    <li><a href="#canciones" class="nav-link">Tracklist</a></li>
+                    <li><a href="galeria.html" class="nav-link">Galería y Videos</a></li>
+                    <li><a href="eras.html" class="nav-link">Eras y Versos</a></li>
+                    <li><a href="comunidad.html" class="nav-link">Zona Fan</a></li>
+                    <li><a href="https://www.oliviarodrigo.com" target="_blank" rel="noopener noreferrer" class="nav-link nav-external">Sitio Oficial ↗</a></li>
+                </ul>
+            </nav>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir Menú" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero-section">
+        <div class="hero-image-placeholder">
+            <img src="imagenes/you seem pretty sad for a girl so in love-banner.png" alt="Olivia Rodrigo - you seem pretty sad for a girl so in love Banner" class="featured-img">
+        </div>
+        <div class="hero-content">
+            <span class="badge-tag">Fase 3 · Edición Ampliada</span>
+            <h1 class="hero-title">you seem pretty sad for a girl so in love</h1>
+            <p class="hero-subtitle">Una explosión de angustia juvenil, guitarras distorsionadas, melancolía pop y la honestidad lírica más pura de Olivia Rodrigo.</p>
+            <div class="hero-buttons">
+                <a href="#canciones" class="btn btn-primary">Explorar Tracklist</a>
+                <a href="galeria.html" class="btn btn-secondary">Ir a Galería y Videos</a>
+            </div>
+            <div class="hero-stats" id="heroStats">
+                <span><strong>6</strong> pistas</span>
+                <span>·</span>
+                <span><strong>3</strong> videoclips</span>
+                <span>·</span>
+                <span><strong id="favCount">0</strong> favoritas</span>
+            </div>
+        </div>
+    </section>
+
+    <main class="content-wrapper">
+        <section id="concepto" class="section-block">
+            <div class="section-header">
+                <span class="sub-title">La Historia Detrás</span>
+                <h2 class="section-title">El Concepto del Álbum</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="grid-2-columns">
+                <div class="text-card">
+                    <h3>La dualidad entre la euforia del enamoramiento y la ansiedad dentro de una relación.</h3>
+                    <p>Tras el impacto de <em>SOUR</em> y <em>GUTS</em>, Olivia Rodrigo presenta <strong>you seem pretty sad for a girl so in love</strong>, una cápsula emocional que contrasta la ilusión inicial con el desgaste y la lucidez de una ruptura.</p>
+                    <p>Esta Fase 3 reorganiza el proyecto en rutas dedicadas para mejorar la lectura, sumar filtros interactivos y guardar tus preferencias en el navegador.</p>
+
+                    <h4>Aspectos Clave de la Era:</h4>
+                    <ul class="styled-list">
+                        <li><strong>Crecimiento Sonoro:</strong> Synth-pop sombrío, baladas de piano y rock alternativo.</li>
+                        <li><strong>Líricas Sinceras:</strong> Autocrítica, expectativas ajenas y autonomía emocional.</li>
+                        <li><strong>Cohesión Estética:</strong> Tonos rosados melancólicos y contraste azul profundo.</li>
+                    </ul>
+                </div>
+
+                <div class="media-card-container">
+                    <div class="image-box">
+                        <img src="imagenes/you seem pretty sad for a girl so in love-concepto.jpg" alt="Olivia Rodrigo Concepto you seem pretty sad for a girl so in love" class="content-img">
+                        <div class="image-overlay">
+                            <p>Retrato Promocional — Era you seem pretty sad for a girl so in love</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="canciones" class="section-block bg-alt">
+            <div class="section-header">
+                <span class="sub-title">Tracklist Interactivo</span>
+                <h2 class="section-title">Explora y Filtra las Canciones</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="controls-bar">
+                <input type="search" id="trackSearch" class="search-input" placeholder="Buscar por título o temática (ej. piano, synth, ruptura)..." aria-label="Buscar canción">
+                <div class="filter-pills" id="trackFilters">
+                    <button type="button" class="filter-btn active" data-mood="all">Todas</button>
+                    <button type="button" class="filter-btn" data-mood="synth">Synth / Bailable</button>
+                    <button type="button" class="filter-btn" data-mood="balada">Balada / Íntima</button>
+                    <button type="button" class="filter-btn" data-mood="rock">Rock / Rebelde</button>
+                </div>
+            </div>
+
+            <div class="tracklist-container" id="tracklistContainer">
+                <article class="track-item" data-track="1" data-mood="synth" data-title="Drop Dead">
+                    <div class="track-header">
+                        <span class="track-number">01</span>
+                        <div class="track-info">
+                            <h4>Drop Dead</h4>
+                            <span class="track-meta">Synth-pop · 3:45</span>
+                        </div>
+                        <button type="button" class="fav-btn" data-fav="Drop Dead" aria-label="Marcar Drop Dead como favorita" title="Favorita">♡</button>
+                        <button type="button" class="track-expand-btn" aria-label="Ver detalles">+</button>
+                    </div>
+                    <div class="track-body">
+                        <p>Ritmo marcado y atmósfera sombría pero bailable; aborda con ironía la fascinación magnética y el límite entre obsesión y sarcasmo.</p>
+                    </div>
+                </article>
+
+                <article class="track-item" data-track="2" data-mood="synth" data-title="stupid song">
+                    <div class="track-header">
+                        <span class="track-number">02</span>
+                        <div class="track-info">
+                            <h4>stupid song</h4>
+                            <span class="track-meta">Pop dinámico · 3:29</span>
+                        </div>
+                        <button type="button" class="fav-btn" data-fav="stupid song" aria-label="Marcar stupid song como favorita" title="Favorita">♡</button>
+                        <button type="button" class="track-expand-btn" aria-label="Ver detalles">+</button>
+                    </div>
+                    <div class="track-body">
+                        <p>Equilibra una base instrumental bailable con la frustración y complicidad de tropezar con el mismo patrón amoroso.</p>
+                    </div>
+                </article>
+
+                <article class="track-item" data-track="3" data-mood="balada" data-title="the cure">
+                    <div class="track-header">
+                        <span class="track-number">03</span>
+                        <div class="track-info">
+                            <h4>the cure</h4>
+                            <span class="track-meta">Piano / Introspectiva · 4:57</span>
+                        </div>
+                        <button type="button" class="fav-btn" data-fav="the cure" aria-label="Marcar the cure como favorita" title="Favorita">♡</button>
+                        <button type="button" class="track-expand-btn" aria-label="Ver detalles">+</button>
+                    </div>
+                    <div class="track-body">
+                        <p>Evoluciona desde un piano íntimo hacia capas envolventes sobre la aceptación y el tiempo que exige sanar.</p>
+                    </div>
+                </article>
+
+                <article class="track-item" data-track="4" data-mood="balada" data-title="less">
+                    <div class="track-header">
+                        <span class="track-number">04</span>
+                        <div class="track-info">
+                            <h4>less</h4>
+                            <span class="track-meta">Balada · 3:13</span>
+                        </div>
+                        <button type="button" class="fav-btn" data-fav="less" aria-label="Marcar less como favorita" title="Favorita">♡</button>
+                        <button type="button" class="track-expand-btn" aria-label="Ver detalles">+</button>
+                    </div>
+                    <div class="track-body">
+                        <p>Balada guiada por el piano que retrata el instante exacto en que se asume el final de un vínculo.</p>
+                    </div>
+                </article>
+
+                <article class="track-item" data-track="5" data-mood="rock" data-title="my way">
+                    <div class="track-header">
+                        <span class="track-number">05</span>
+                        <div class="track-info">
+                            <h4>my way</h4>
+                            <span class="track-meta">Pop Rock · 3:00</span>
+                        </div>
+                        <button type="button" class="fav-btn" data-fav="my way" aria-label="Marcar my way como favorita" title="Favorita">♡</button>
+                        <button type="button" class="track-expand-btn" aria-label="Ver detalles">+</button>
+                    </div>
+                    <div class="track-body">
+                        <p>Declaración de autonomía y liberación personal para romper expectativas y seguir el propio camino.</p>
+                    </div>
+                </article>
+
+                <article class="track-item" data-track="6" data-mood="rock" data-title="expectations">
+                    <div class="track-header">
+                        <span class="track-number">06</span>
+                        <div class="track-info">
+                            <h4>expectations</h4>
+                            <span class="track-meta">Rock Alternativo · 3:41</span>
+                        </div>
+                        <button type="button" class="fav-btn" data-fav="expectations" aria-label="Marcar expectations como favorita" title="Favorita">♡</button>
+                        <button type="button" class="track-expand-btn" aria-label="Ver detalles">+</button>
+                    </div>
+                    <div class="track-body">
+                        <p>Tema visceral sobre el peso de las expectativas ajenas y la decisión de dejar de encajar.</p>
+                    </div>
+                </article>
+            </div>
+            <p id="trackEmptyState" class="empty-state hidden">No hay canciones que coincidan con ese filtro.</p>
+        </section>
+
+        <section id="interactivo" class="section-block">
+            <div class="section-header">
+                <span class="sub-title">Interacción Fan</span>
+                <h2 class="section-title">Recomendador Según tu Ánimo</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="interactive-box">
+                <h3>¿Cómo te sientes hoy?</h3>
+                <p>Elige un estado de ánimo para recibir una pista del tracklist de esta era:</p>
+                <div class="emotion-buttons">
+                    <button type="button" class="btn-emotion" data-song="the cure" data-desc="Ideal para procesar heridas con calma y dejar que el piano acompañe.">Melancólico / Sanando</button>
+                    <button type="button" class="btn-emotion" data-song="my way" data-desc="Perfecta para soltar culpas, subir el volumen y elegirte a ti.">Rebelde / Libre</button>
+                    <button type="button" class="btn-emotion" data-song="Drop Dead" data-desc="Para canalizar la tensión y la ironía en pista.">Irónico / En Tensión</button>
+                    <button type="button" class="btn-emotion" data-song="expectations" data-desc="Descarga directa cuando sientes demasiada presión externa.">Cansado / Sin Filtros</button>
+                </div>
+
+                <div id="recommendationDisplay" class="recommendation-result hidden" aria-live="polite">
+                    <h4 id="recSongTitle">Canción Recomendada</h4>
+                    <p id="recSongDesc"></p>
+                    <a href="comunidad.html" class="btn btn-secondary btn-sm">Comentar esta canción en Zona Fan →</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h4>Olivia Rodrigo Hub</h4>
+                <p>Proyecto académico Fase 3: navegación multipágina, filtros, almacenamiento local y validación.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Enlaces Oficiales</h4>
+                <ul class="footer-links">
+                    <li><a href="https://www.oliviarodrigo.com" target="_blank" rel="noopener noreferrer">Sitio Oficial</a></li>
+                    <li><a href="https://open.spotify.com" target="_blank" rel="noopener noreferrer">Spotify</a></li>
+                    <li><a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas del Sitio</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="galeria.html">Galería y Videos</a></li>
+                    
+                    <li><a href="comunidad.html">Zona Fan y Enlaces</a></li>
+                   
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Proyecto · Fase 3 · Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+    
+</body>
+</html>

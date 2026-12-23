@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zona Fan y Enlaces | Olivia Rodrigo — Fase 3</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="imagenes/logo_olivia.pgn">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,600;0,800;1,400&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body data-page="community">
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <header class="main-header">
+        <div class="header-container">
+            <a href="index.html" class="logo-container">
+                <img src="imagenes/logo_olivia.png" alt="Logo de Olivia Rodrigo">
+                <span class="site-title">OLIVIA RODRIGO</span>
+            </a>
+
+            <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+                <ul>
+                    <li><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li><a href="index.html#concepto" class="nav-link">El Álbum</a></li>
+                    <li><a href="index.html#canciones" class="nav-link">Tracklist</a></li>
+                    <li><a href="galeria.html" class="nav-link">Galería y Videos</a></li>
+                    <li><a href="eras.html" class="nav-link">Eras y Versos</a></li>
+                    <li><a href="comunidad.html" class="nav-link active">Zona Fan</a></li>
+                    <li><a href="https://www.oliviarodrigo.com" target="_blank" rel="noopener noreferrer" class="nav-link nav-external">Sitio Oficial ↗</a></li>
+                </ul>
+            </nav>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir Menú" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="content-wrapper">
+        <section class="section-block">
+            <div class="section-header">
+                <span class="sub-title">Participación</span>
+                <h1 class="section-title">Muro de Reseñas y Favoritas</h1>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="grid-2-columns community-grid">
+                <form id="fanForm" class="fan-form" novalidate>
+                    <h3>Deja tu comentario</h3>
+
+                    <div class="form-group">
+                        <label for="fanName">Nombre o apodo</label>
+                        <input type="text" id="fanName" name="fanName" required minlength="2" placeholder="Ej. Diego">
+                        <small class="error-msg" id="nameError"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="fanEmail">Correo electrónico</label>
+                        <input type="email" id="fanEmail" name="fanEmail" required placeholder="tu@correo.com">
+                        <small class="error-msg" id="emailError"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="fanTrack">Canción favorita de la era</label>
+                        <select id="fanTrack" name="fanTrack">
+                            <option value="Drop Dead">Drop Dead</option>
+                            <option value="stupid song">stupid song</option>
+                            <option value="the cure">the cure</option>
+                            <option value="less">less</option>
+                            <option value="my way">my way</option>
+                            <option value="expectations">expectations</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="fanMessage">Tu reseña</label>
+                        <textarea id="fanMessage" name="fanMessage" rows="4" required minlength="10" placeholder="¿Qué verso o producción te marcó más?"></textarea>
+                        <small class="error-msg" id="messageError"></small>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Publicar reseña</button>
+                    <p id="formSuccess" class="form-success hidden" role="status">¡Reseña guardada en tu navegador!</p>
+                </form>
+
+                <div class="comments-panel">
+                    <div class="panel-header">
+                        <h3>Reseñas guardadas</h3>
+                        <button type="button" id="clearCommentsBtn" class="btn btn-secondary btn-sm">Limpiar</button>
+                    </div>
+                    <div id="commentsList" class="comments-list"></div>
+
+                    <div class="favorites-box">
+                        <h4>Tus canciones marcadas como ♡</h4>
+                        <ul id="savedFavoritesList" class="favorites-tags"></ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-block bg-alt">
+            <div class="section-header">
+                <span class="sub-title">Calidad y Navegación</span>
+                <h2 class="section-title">Comprobador de Enlaces y Recursos</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="checker-box">
+                <p>Verifica rápidamente las rutas internas y recursos externos configurados en el sitio:</p>
+                <button type="button" id="runLinkCheck" class="btn btn-primary">Ejecutar comprobación</button>
+                <ul id="linkCheckResults" class="check-results"></ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h4>Olivia Rodrigo Hub</h4>
+                <p>Persistencia local con <code>localStorage</code> y validación de formularios.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Enlaces Oficiales</h4>
+                <ul class="footer-links">
+                    <li><a href="https://www.oliviarodrigo.com" target="_blank" rel="noopener noreferrer">Sitio Oficial</a></li>
+                    <li><a href="https://open.spotify.com" target="_blank" rel="noopener noreferrer">Spotify</a></li>
+                    <li><a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas del Sitio</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="galeria.html">Galería y Videos</a></li>
+                    <li><a href="comunidad.html">Zona Fan y Enlaces</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Proyecto · Fase 3 · Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+     
+</body>
+</html> 
